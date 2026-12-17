@@ -1,0 +1,5 @@
+Channel steps, strip derivatives, flagged CMI checks: 18
+Shift-clock orbit checks: 36
+Direct and complementary support tests: 30
+Flag reduction passed; rational series checks: 24
+Controls: order, transpose, unrestricted Kraus rank, naive flag deletion rejected.
